@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --color1:  #47c5d6;
+    --color2:  #63d4e0;
+    --color3:  #80e2eb;
+    --color4:  #9cf1f5;
+    --color5:  #b8ffff;
+    --color6:  #9e9e9e;
+    --color7:  #8c8c8c;
+    --color8:  #797979;
+    --color9:  #676767;
+    --color10: #545454;
+    --dark: #3a3a3a;
+}
+body{
+    height: 100vh;
+    background-image: linear-gradient(to top, var(--color1), var(--color3));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+h1{
+    font-family: monospace;
+    font-size: 2.8em;
+    margin-bottom: 10px;
+    padding: 4px;
+    border-radius: 5px;
+    background-color: whitesmoke;
+    animation: dark-to-light 0.3s ease-in-out;
+}
+main{
+    background-color: whitesmoke;
+    width: 70%;
+    height: 70%;
+    display: flex;
+    flex-direction: row-reverse;
+    border-radius: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    animation: dark-to-light 0.3s ease-in-out;
+}
+#login-pesquisa{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    gap: 20px;
+
+}
+#login-pesquisa div{
+    margin-top: 150px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+#icon{
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 2em;
+}
+.icon{
+    display: block;
+    font-size: 2.5em;
+}
+.text{
+    display: none;
+}
+#imagem-background{
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    padding: 15%;
+    display: block;
+    background-image: url(../img/Programming2.png);
+    background-position: center;
+    background-size: cover
+}
+.dark{
+    background-color: var(--dark);
+    color: whitesmoke;
+    animation: light-to-dark 0.3s ease-in-out;
+}
+
+
+
+
+
+
+@keyframes light-to-dark{
+    0%{
+        background-color: whitesmoke;
+    }
+    100%{
+        background-color: var(--dark);
+    }
+}
+@keyframes dark-to-light{
+    0%{
+        background-color: var(--dark);
+    }
+    100%{
+        background-color: whitesmoke;
+    }
+}
